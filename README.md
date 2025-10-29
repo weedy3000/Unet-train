@@ -60,32 +60,6 @@ Examples:
 
 If the specified data path doesn't exist or dataset_type is 'dummy', the training will use a dummy dataset for demonstration purposes.
 
-### Testing
-
-To verify that the model is working correctly, you can run the following test scripts:
-
-```bash
-# Test basic DDPM model functionality
-python test_ddpm.py
-
-# Test the full training pipeline (including data loading)
-python test_training.py
-
-# Run comprehensive tests (verify all fixes)
-python final_test.py
-
-# Test data loader fixes
-python test_dataloader.py
-
-# Test device mismatch issue fix
-python test_device_fix.py
-
-# Test MNIST dataset channel mismatch issue
-python test_mnist_channels.py
-
-# Test sampling channel fixes
-python test_sampling_fix.py
-```
 
 ### Windows Compatibility
 
